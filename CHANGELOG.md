@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.2 (2026-12-31)
+- **Sửa 2 lỗi thực tế với Meta Graph API (đã kiểm chứng trên Fanpage thật `FB Trend Test Lab`):**
+  - Bỏ trường `shares` khỏi truy vấn `/{page_id}/videos` và `/{page_id}/video_reels` (tránh lỗi HTTP 400 `(#100) Tried accessing nonexisting field (shares)`).
+  - Hỗ trợ đọc định dạng thời gian `created_time` kiểu `%Y-%m-%dT%H:%M:%S%z` (`+0000` không dấu `:`) của Meta để phân loại chính xác video/Reel mới đăng vào tầng `hot`.
+
 ## v0.2.1 (2026-12-31)
 - Thiết kế & tích hợp **logo riêng** cho FB Trend Monitor đồng bộ trên mọi nơi:
   - Icon nhúng trực tiếp vào file `fb-trend-monitor-windows-x64.exe` (đa kích thước `16–256px`).
