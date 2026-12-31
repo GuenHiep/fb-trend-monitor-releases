@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.5 (2027-01-01)
+- **Công cụ `🔑 Đổi Token Vĩnh Viễn` ngay trong tab Fanpage (miễn phí 100%):** Dán `App ID` + `App Secret` + `User Access Token` ngắn hạn → app tự gọi Meta đổi sang token 60 ngày rồi lấy **Never-Expiring Page Access Token** cho từng Fanpage (hỗ trợ chế độ *chỉ cập nhật Page đang có*, *chọn từng Page mới*, hoặc *thêm tất cả*; không lưu `App Secret`).
+- **Đếm đủ cả comment gốc & reply:** Chuyển truy vấn Meta Graph API sang `comments.filter(stream).summary(true).limit(0)` (tự động fallback về `comments.summary(true).limit(0)` nếu gặp lỗi mã `100`).
+- **Cảnh báo Token hết hạn / lỗi API tức thì:**
+  - Banner đỏ trên **Tổng quan** + hiển thị rõ lý do lỗi (vd: `Token hết hạn (190)`) ngay trên từng dòng **Fanpage**.
+  - Nút **`🔑`** sửa nhanh Token cho từng Fanpage riêng lẻ (lưu xong tự xóa trạng thái lỗi và quét lại ngay).
+  - Tự động gửi **1 tin cảnh báo Telegram** khi có Fanpage chuyển từ `ok → error` (không spam lặp lại ở các chu kỳ sau).
+- **Chuông & thông báo màn hình Windows:** Tích hợp âm thanh chuông Web Audio + Web Notification khi phát hiện video trending (kèm công tắc bật/tắt `sound_alert_enabled` và nút **🔔 Thử chuông & thông báo** trong Cài đặt).
+- **Script chạy nền 24/7 (`scripts/setup-background-24x7.ps1`):** Đăng ký (hoặc `-Uninstall`) tác vụ tự động chạy `--headless` khi đăng nhập Windows.
+
 ## v0.2.4 (2026-12-31)
 - **Hiển thị chi tiết `View`, `Like`, `Comment`, `Share` & tỷ lệ tương tác (`TT %`)** đồng bộ trên toàn bộ ứng dụng:
   - **API & SQLite (`Account`):** Bổ sung tổng hợp `total_likes`, `total_comments`, `total_shares` và mức tăng mới nhất `delta_views`, `delta_likes`, `delta_comments`, `delta_shares` theo từng Fanpage.
