@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.3 (2026-12-31)
+- **Tách biệt hoàn toàn dữ liệu theo chế độ (`META API` ↔ `GIẢ LẬP`):** Khi ở `META API`, toàn bộ Tổng quan, Biểu đồ, Danh sách Fanpage, Video và Cảnh báo **chỉ hiển thị Fanpage & video thật** (không bị trộn 5.000 video giả lập).
+- **Tab `📋 Fanpage` riêng biệt:**
+  - Bảng quản lý Fanpage đầy đủ: `Follower`, `Số video`, `Tổng View`, `Tổng tương tác`, `Đang hot`, trạng thái/lần quét cuối, tìm kiếm & lọc theo trạng thái.
+  - Thao tác nhanh 1 bấm: `🎬` mở danh sách video của đúng Page đó, `↗` mở thẳng Fanpage trên Facebook, `Bật/Tắt`, `Xóa`.
+  - Hỗ trợ **nhập hàng loạt 50+ Fanpage** từ văn bản CSV/TXT (`Tên Page,Page ID,Page Access Token,Followers`).
+- **Tách riêng tab `🧪 Giả lập`** và ẩn nút `🔥 Bơm Viral` khi đang chạy chế độ thật.
+- **Lấy chính xác lượt xem Reels thật** qua `/{video_id}/video_insights` (`fb_reels_total_plays` / `total_video_views` / `blue_reels_play_count`) và tự cập nhật `followers_count` của Page.
+- **Biểu đồ Top 8** hiển thị rõ cả **Tên video • Tên Fanpage**.
+
 ## v0.2.2 (2026-12-31)
 - **Sửa 2 lỗi thực tế với Meta Graph API (đã kiểm chứng trên Fanpage thật `FB Trend Test Lab`):**
   - Bỏ trường `shares` khỏi truy vấn `/{page_id}/videos` và `/{page_id}/video_reels` (tránh lỗi HTTP 400 `(#100) Tried accessing nonexisting field (shares)`).
