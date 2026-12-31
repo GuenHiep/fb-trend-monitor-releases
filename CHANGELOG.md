@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.6 (2027-01-01)
+- **Phân cấp `👥 Acc & Fanpage` (nhấn tên Acc để xem toàn bộ Fanpage của Acc đó):**
+  - **Cột trái — Danh sách Acc (Nick Facebook):** Hiển thị `🌐 Tất cả Fanpage` cùng từng Acc với tổng số Page, tổng video, `👁️ View`, `👍 Like`, `💬 Comment`, badge số video đang hot và số Page lỗi. Có ô tìm kiếm Acc và nút `+ Acc mới`.
+  - **Cột phải — Danh sách Fanpage theo Acc đang chọn:** Nhấn bất kỳ tên Acc nào bên trái sẽ lọc đúng các Fanpage của Acc đó và tự điền sẵn tên Acc khi thêm/đổi token/nhập hàng loạt.
+  - **Tự nhận diện tên nick Facebook từ Meta:** Khi dùng **`🔑 Đổi Token Vĩnh Viễn`**, nếu để trống ô *Tên Acc*, app tự gọi `GET /me?fields=name` lấy đúng tên nick Facebook gắn cho toàn bộ Fanpage tìm thấy.
+  - **Quản lý linh hoạt 1 bấm:** Nút **`✏️ Đổi tên Acc`** (đổi hàng loạt qua `POST /api/owners/rename`), nút **`👤`** trên từng dòng Fanpage để chuyển Page sang Acc khác, hỗ trợ cột thứ 5 (`Tên Acc`) trong **Nhập hàng loạt**, và tự nhóm Simulator thành `Acc Giả Lập #01`, `#02`...
+  - **Migration SQLite an toàn:** Tự động thêm cột `accounts.owner_name` và index trên DB cũ, **không mất dữ liệu**.
+
 ## v0.2.5 (2027-01-01)
 - **Công cụ `🔑 Đổi Token Vĩnh Viễn` ngay trong tab Fanpage (miễn phí 100%):** Dán `App ID` + `App Secret` + `User Access Token` ngắn hạn → app tự gọi Meta đổi sang token 60 ngày rồi lấy **Never-Expiring Page Access Token** cho từng Fanpage (hỗ trợ chế độ *chỉ cập nhật Page đang có*, *chọn từng Page mới*, hoặc *thêm tất cả*; không lưu `App Secret`).
 - **Đếm đủ cả comment gốc & reply:** Chuyển truy vấn Meta Graph API sang `comments.filter(stream).summary(true).limit(0)` (tự động fallback về `comments.summary(true).limit(0)` nếu gặp lỗi mã `100`).
