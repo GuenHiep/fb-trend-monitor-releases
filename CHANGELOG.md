@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.1 (2026-12-31)
+- Thiết kế & tích hợp **logo riêng** cho FB Trend Monitor đồng bộ trên mọi nơi:
+  - Icon nhúng trực tiếp vào file `fb-trend-monitor-windows-x64.exe` (đa kích thước `16–256px`).
+  - Icon thanh tiêu đề cửa sổ Windows, taskbar và shortcut Desktop.
+  - Logo sidebar, favicon và icon màn hình chính điện thoại PWA (`192×192`, `512×512`).
+
 ## v0.2.0 (2026-12-31)
 - **Cửa sổ ứng dụng Desktop Windows gốc (WebView2):** Mở thẳng giao diện quản lý `1380×860`, **ẩn hoàn toàn cửa sổ dòng lệnh đen**. Vẫn giữ cổng LAN cho iPhone/Android truy cập cùng Wi-Fi.
 - **Bộ 3 biểu đồ tương tác trực quan ngay trên Tổng quan:**
