@@ -23,11 +23,12 @@
 1. Vào mục **[Releases](https://github.com/GuenHiep/fb-trend-monitor-releases/releases/latest)**.
 2. Tải file `fb-trend-monitor-windows-x64.exe` đặt vào một thư mục riêng (ví dụ `D:\FB-Trend-Monitor\`).
 3. Nhấn đúp để chạy. Lần đầu chạy, app sẽ:
+   - Mở thẳng **cửa sổ ứng dụng Desktop có giao diện quản lý, biểu đồ (chart) và danh sách** (không hiện màn hình đen CMD).
    - Tự tạo cơ sở dữ liệu SQLite tại thư mục `data\fb-trend-monitor.db`.
-   - Tự khởi tạo sẵn **50 tài khoản giả lập × 100 video (5.000 video)** để bạn trải nghiệm ngay.
-   - Tự mở trình duyệt tại `http://127.0.0.1:8787`.
+   - Tự khởi tạo sẵn **50 tài khoản giả lập × 100 video (5.000 video)** kèm **5 chu kỳ lịch sử** để biểu đồ và danh sách sống động ngay từ giây đầu tiên.
+   - Đồng thời mở cổng mạng `http://127.0.0.1:8787` (và link LAN) để điện thoại truy cập.
 
-*(Nếu muốn đổi cổng mạng: chạy lệnh `.\fb-trend-monitor-windows-x64.exe --port 9000`)*
+*(Chạy chế độ server không giao diện trên VPS: `.\fb-trend-monitor-windows-x64.exe --headless --port 9000`)*
 
 ---
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.2.0 (2026-12-31)
+- **Cửa sổ ứng dụng Desktop Windows gốc (WebView2):** Mở thẳng giao diện quản lý `1380×860`, **ẩn hoàn toàn cửa sổ dòng lệnh đen**. Vẫn giữ cổng LAN cho iPhone/Android truy cập cùng Wi-Fi.
+- **Bộ 3 biểu đồ tương tác trực quan ngay trên Tổng quan:**
+  - Biểu đồ xu hướng quét (đường diện tích `Δ View` + cột `Spike phát hiện`).
+  - Biểu đồ Donut phân bổ tầng quét `Hot` / `Warm` / `Cold`.
+  - Biểu đồ cột ngang Top 8 video có hệ số đột biến cao nhất (bấm trực tiếp để mở biểu đồ chi tiết).
+- **Danh sách Tài khoản nổi bật** trên Tổng quan (bấm vào acc để lọc video của acc đó).
+- **Biểu đồ chi tiết video kép:** Kết hợp đường tổng `Views` (cam) và cột `Δ View` (xanh) theo từng lần quét.
+- **Tự động khởi tạo 5 chu kỳ lịch sử có sẵn viral** ngay lần mở đầu để biểu đồ và danh sách sống động tức thì.
+- Migration SQLite tự động bổ sung `total_delta_views` cho DB cũ từ `v0.1.0` (không mất dữ liệu).
+
 ## v0.1.0 (2026-12-31)
 - Phiên bản đầu tiên của **FB Trend Monitor** (Rust Core + embedded Responsive Web App / PWA).
 - Bộ lập lịch quét theo phút (1–1440 phút) kèm chế độ quét phân tầng (`hot` / `warm` / `cold`).
