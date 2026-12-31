@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.4 (2026-12-31)
+- **Hiển thị chi tiết `View`, `Like`, `Comment`, `Share` & tỷ lệ tương tác (`TT %`)** đồng bộ trên toàn bộ ứng dụng:
+  - **API & SQLite (`Account`):** Bổ sung tổng hợp `total_likes`, `total_comments`, `total_shares` và mức tăng mới nhất `delta_views`, `delta_likes`, `delta_comments`, `delta_shares` theo từng Fanpage.
+  - **Tab `📋 Fanpage`:** Tách rõ từng cột `👁️ View`, `👍 Like`, `💬 Comment`, `↗ Share`, `TT %`, kèm nhãn `+Δ` màu xanh ngay dưới số tổng khi có tăng trưởng mới.
+  - **Tab `🎬 Video & Xu hướng` & bảng Top Video trên Tổng quan:** Tách cột `View`, `Like`, `Comment`, `Share` (kèm `+Δ`) và `TT %` thay vì gộp chung.
+  - **Danh sách Tài khoản nổi bật (Tổng quan):** Hiển thị nhanh `video • 👁️ view • 👍 like • 💬 cmt`.
+  - **Modal chi tiết video:** Mở rộng thành 8 thẻ chỉ số (`Tổng View`, `Tổng Like`, `Tổng Comment`, `Tổng Share`, `Tỷ lệ tương tác`, `Tốc độ điểm/phút`, `Hệ số đột biến`, `Tầng quét` kèm `+Δ`) và bổ sung **bảng lịch sử 10 lần quét gần nhất**.
+
 ## v0.2.3 (2026-12-31)
 - **Tách biệt hoàn toàn dữ liệu theo chế độ (`META API` ↔ `GIẢ LẬP`):** Khi ở `META API`, toàn bộ Tổng quan, Biểu đồ, Danh sách Fanpage, Video và Cảnh báo **chỉ hiển thị Fanpage & video thật** (không bị trộn 5.000 video giả lập).
 - **Tab `📋 Fanpage` riêng biệt:**
